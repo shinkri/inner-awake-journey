@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>なぜ、内観と神経系なのか｜Inner Awake Journey</title>
+<meta name="description" content="頑張っているのに変われないのは、意志が弱いからではありません。ノイズ・神経系・内観。この3つの関係がわかると、変わり方の順番が見えてきます。トップの人ほど頑張らずに、呼吸で整えてから動く理由。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#171823;
+  --dusk:#232435;
+  --mist:#9a9cb5;
+  --paper:#f5f4f6;
+  --paper-deep:#eae8ee;
+  --ink:#2b2a33;
+  --ink-soft:#5d5b6b;
+  --gold:#b9985e;
+  --gold-deep:#9a7c44;
+  --serif:'Shippori Mincho','Hiragino Mincho ProN',serif;
+  --sans:'Zen Kaku Gothic New','Hiragino Kaku Gothic ProN',sans-serif;
+  --latin:'Cormorant Garamond',serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:2.1;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.narrow{max-width:680px;margin:0 auto;padding:0 24px}
+.section{padding:100px 0}
+.eyebrow{font-family:var(--latin);font-size:13px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.h2{font-family:var(--serif);font-size:clamp(24px,4vw,34px);font-weight:600;line-height:1.75;letter-spacing:.06em}
+.lead{color:var(--ink-soft);margin-top:22px}
+.fx{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s ease}
+.fx.on{opacity:1;transform:none}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:18px 28px;transition:background .4s,box-shadow .4s}
+nav.scrolled{background:rgba(23,24,35,.9);backdrop-filter:blur(10px)}
+.brand{font-family:var(--latin);font-size:15px;letter-spacing:.26em;color:var(--paper)}
+.nav-cta{background:var(--gold);color:#fff;padding:9px 22px;border-radius:999px;font-size:13px;letter-spacing:.12em;font-weight:700;transition:background .3s}
+.nav-cta:hover{background:var(--gold-deep)}
+
+.hero{position:relative;min-height:72svh;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--paper);overflow:hidden;
+background:linear-gradient(180deg,#131420 0%,#1d1e30 40%,#3a3350 75%,#6d5a75 100%)}
+.hero-inner{position:relative;z-index:2;padding:140px 24px 110px;max-width:800px}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(26px,5.2vw,44px);line-height:1.85;letter-spacing:.1em}
+.hero h1 em{font-style:normal;color:#e8cf9e}
+.hero-sub{margin-top:28px;font-size:clamp(13.5px,1.9vw,15.5px);letter-spacing:.14em;opacity:.85}
+
+.dark{background:var(--night);color:var(--paper)}
+.dark .lead{color:rgba(245,244,246,.75)}
+
+.point{margin-top:44px;display:grid;gap:16px}
+.point-card{background:#fff;border:1px solid rgba(43,42,51,.08);border-radius:16px;padding:28px 30px;box-shadow:0 2px 12px rgba(43,42,51,.04)}
+.dark .point-card{background:rgba(245,244,246,.05);border-color:rgba(245,244,246,.14);box-shadow:none}
+.point-card h3{font-family:var(--serif);font-size:18px;font-weight:600;letter-spacing:.06em;margin-bottom:8px}
+.point-card h3 span{font-family:var(--latin);font-size:12px;letter-spacing:.26em;color:var(--gold);display:block;margin-bottom:6px}
+.point-card p{font-size:14.5px;color:var(--ink-soft)}
+.dark .point-card p{color:rgba(245,244,246,.78)}
+
+.compare{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:680px){.compare{grid-template-columns:1fr}}
+.comp{border-radius:16px;padding:30px 28px}
+.comp.bad{background:var(--paper-deep);border:1px solid rgba(43,42,51,.06)}
+.comp.good{background:#fff;border:1px solid rgba(185,152,94,.4);box-shadow:0 6px 24px rgba(43,42,51,.06)}
+.comp h3{font-family:var(--serif);font-size:16.5px;font-weight:600;letter-spacing:.06em;margin-bottom:14px}
+.comp.bad h3{color:var(--ink-soft)}
+.comp.good h3{color:var(--gold-deep)}
+.comp ol{list-style:none;display:grid;gap:8px;font-size:14px;color:var(--ink-soft)}
+.comp ol li{position:relative;padding-left:20px}
+.comp ol li::before{content:"";position:absolute;left:2px;top:12px;width:8px;height:1.5px;background:var(--gold)}
+.comp.bad ol li::before{background:var(--ink-soft);opacity:.5}
+
+.aha{margin-top:52px;background:var(--paper-deep);border-left:2px solid var(--gold);border-radius:0 12px 12px 0;padding:26px 30px;font-family:var(--serif);font-size:16px;letter-spacing:.06em;line-height:2.2}
+.dark .aha{background:rgba(245,244,246,.06);color:rgba(245,244,246,.92)}
+
+.cta-band{background:linear-gradient(180deg,#131420 0%,#2c2841 60%,#4a3f5c 100%);color:var(--paper);text-align:center;position:relative;overflow:hidden}
+.cta-band::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 30% at 50% 100%,rgba(233,207,158,.22),transparent 70%);pointer-events:none}
+.cta-inner{position:relative;z-index:2}
+.cta-msg{font-family:var(--serif);font-size:clamp(19px,3.2vw,27px);line-height:2.2;letter-spacing:.1em}
+.cta-msg em{font-style:normal;color:#e8cf9e}
+.cta-btn{display:inline-block;margin-top:40px;background:rgba(245,244,246,.97);color:#4c3f63;font-weight:700;letter-spacing:.16em;padding:17px 50px;border-radius:999px;font-size:14.5px;transition:transform .3s,box-shadow .3s}
+.cta-btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(0,0,0,.35)}
+footer{background:var(--night);color:rgba(245,244,246,.55);text-align:center;padding:40px 24px;font-size:12.5px;letter-spacing:.12em}
+footer a{text-decoration:underline;text-underline-offset:3px}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="brand">INNER AWAKE JOURNEY</div>
+  <a class="nav-cta" href="index.html">ジャーニーを見る</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Why inner work</p>
+    <h1>頑張っても変われないのは、<br>意志が弱いからじゃない。<br><em>順番を知らないだけ。</em></h1>
+    <p class="hero-sub">内観と神経系。この2つがわかると、変わり方が見えてきます。<br>読むのに5分だけください。</p>
+  </div>
+</header>
+
+<!-- 1. ノイズ -->
+<section class="section">
+  <div class="narrow fx">
+    <p class="eyebrow">01 / Noise</p>
+    <h2 class="h2">あなたの頭の中は、<br>朝から晩まで鳴りっぱなし。</h2>
+    <p class="lead">通知、メール、SNS、人の評価、昨日の後悔、明日の心配。現代人の頭には、起きた瞬間からノイズが流れ込み続けています。</p>
+    <p class="lead">脳のエネルギーの大半は「今この瞬間」ではなく、過去と未来と他人に使われています。だから一日が終わると、何もしていないのに疲れている。</p>
+    <div class="aha">ノイズが大きいうちは、自分の本音は聞こえません。小さな声だからです。「本当はどうしたいの?」に答えられないのは、あなたが空っぽだからではなく、うるさすぎて聞こえないだけです。</div>
+  </div>
+</section>
+
+<!-- 2. 神経系 -->
+<section class="section dark">
+  <div class="narrow fx">
+    <p class="eyebrow">02 / Nervous system</p>
+    <h2 class="h2">なぜ、神経系を整えるのか。</h2>
+    <p class="lead">緊張やストレスを感じている時、体は「戦うか、逃げるか」のモードに入っています。このモードの時、視野は狭くなり、思考は浅くなり、決断は恐れベースになります。</p>
+    <p class="lead">問題は、このモードが意志ではオフにできないこと。「落ち着こう」と思って落ち着けた経験、ありますか。ないはずです。自律神経は、頭の命令を聞きません。</p>
+    <div class="point">
+      <div class="point-card">
+        <h3><span>Key 01</span>呼吸だけが、例外</h3>
+        <p>心拍も血圧も意志では動かせません。でも呼吸だけは、自分でコントロールできる自律神経の唯一の入口です。呼吸をゆっくりにすると、体は「安全だ」と判断してモードが切り替わります。</p>
+      </div>
+      <div class="point-card">
+        <h3><span>Key 02</span>整うと、ノイズが減る</h3>
+        <p>神経系が整うと、頭の中の音量が下がります。出来事と自分の間に距離が生まれて、反応する代わりに、選べるようになります。同じ一日が、違って見えます。</p>
+      </div>
+      <div class="point-card">
+        <h3><span>Key 03</span>トップの人ほど、頑張らない</h3>
+        <p>成果を出し続ける人ほど、気合いで乗り切ろうとしません。呼吸で状態を整えてから、動く。世界のトップ企業やアスリートが呼吸法を取り入れているのは、精神論より確実だからです。</p>
+      </div>
+    </div>
+    <div class="aha">頑張るとは、緊張したまま走ること。整えるとは、力が出る状態に戻ってから動くこと。同じ努力でも、結果はまったく変わります。</div>
+  </div>
+</section>
+
+<!-- 3. 内観 -->
+<section class="section">
+  <div class="narrow fx">
+    <p class="eyebrow">03 / Inner inquiry</p>
+    <h2 class="h2">なぜ、内観が必要なのか。</h2>
+    <p class="lead">内観とは、自分の内側を観ること。今、何を感じているのか。本当は、どうしたいのか。それを言葉にすることです。</p>
+    <p class="lead">これをせずに走り続けるとどうなるか。行き先を確かめずに、速く漕ぎ続けることになります。頑張っているのに満たされないのは、たいていこれが原因です。向かっている場所が、自分の本音とずれている。</p>
+    <div class="compare">
+      <div class="comp bad">
+        <h3>内観なしで生きると</h3>
+        <ol>
+          <li>他人の正解を、自分の目標にしてしまう</li>
+          <li>達成しても、なぜか満たされない</li>
+          <li>モヤモヤの正体がわからないまま溜まる</li>
+          <li>決断のたびに、人の顔色をうかがう</li>
+        </ol>
+      </div>
+      <div class="comp good">
+        <h3>内観があると</h3>
+        <ol>
+          <li>自分の現在地と本音がわかる</li>
+          <li>選ぶ基準が、外から内に変わる</li>
+          <li>感情を言葉にできて、引きずらない</li>
+          <li>決断が速く、ぶれなくなる</li>
+        </ol>
+      </div>
+    </div>
+    <div class="aha">書くこと、話すことには、頭の中を「見える化」する力があります。もやもやは、言葉になった瞬間に扱えるものに変わる。だから内観には、ジャーナリングと、聞いてくれる相手が要るのです。</div>
+  </div>
+</section>
+
+<!-- 4. 順番 -->
+<section class="section dark">
+  <div class="narrow fx">
+    <p class="eyebrow">04 / The order</p>
+    <h2 class="h2">整える。観る。動き出す。<br>この順番がすべて。</h2>
+    <p class="lead">緊張したまま内観すると、出てくるのは本音ではなく不安です。だから先に神経系を整える。静かになった内側でなら、本当の声が聞こえます。そして本音が言葉になったら、行動は自然に始まります。</p>
+    <p class="lead">逆はうまくいきません。整えずに観れば不安が出る。観ずに動けば空回りする。順番さえ合っていれば、変化は頑張らなくても起きていきます。</p>
+    <div class="aha">ノイズを減らし、神経系を整え、本音を聞いて、動く。トップの人たちが自然にやっているこの循環を、仲間と一緒に1ヶ月かけて身につけるのが、Inner Awake Journeyです。</div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section cta-band">
+  <div class="narrow cta-inner fx">
+    <p class="cta-msg">知識としてわかることと、<br>体感として知っていることは、別物です。<br><em>次は、体感する番です。</em></p>
+    <a class="cta-btn" href="index.html">Inner Awake Journeyを見る</a>
+  </div>
+</section>
+
+<footer>
+  <p style="font-family:var(--latin);letter-spacing:.3em;font-size:13px;color:rgba(245,244,246,.8);margin-bottom:6px">INNER AWAKE JOURNEY</p>
+  <p>presented by <a href="https://shinkri.github.io/shanta-yoga-site/" target="_blank" rel="noopener">Shanta Yoga</a>　慎クリシュナ</p>
+</footer>
+
+<script>
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>40)},{passive:true});
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.fx').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

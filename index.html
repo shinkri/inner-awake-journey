@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inner Awake Journey｜実践と内観の場　全3回・1ヶ月のジャーニー</title>
+<meta name="description" content="頑張っているのに満たされないなら、外側ではなく内側に目を向けるサイン。呼吸と瞑想の実践と内観で自分を知り、外側に振り回されず、勇気を持って動き出せる自分へ。全3回・1ヶ月のジャーニー。8月16日開講。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#171823;
+  --dusk:#232435;
+  --dusk-soft:#2e2f45;
+  --mist:#9a9cb5;
+  --paper:#f5f4f6;
+  --paper-deep:#eae8ee;
+  --ink:#2b2a33;
+  --ink-soft:#5d5b6b;
+  --gold:#b9985e;
+  --gold-deep:#9a7c44;
+  --lav:#8486a8;
+  --serif:'Shippori Mincho','Hiragino Mincho ProN',serif;
+  --sans:'Zen Kaku Gothic New','Hiragino Kaku Gothic ProN',sans-serif;
+  --latin:'Cormorant Garamond',serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.95;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+
+.wrap{max-width:1020px;margin:0 auto;padding:0 24px}
+.narrow{max-width:700px;margin:0 auto;padding:0 24px}
+.section{padding:110px 0}
+.eyebrow{font-family:var(--latin);font-size:13.5px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+.h2{font-family:var(--serif);font-size:clamp(25px,4.2vw,37px);font-weight:600;line-height:1.7;letter-spacing:.06em}
+.lead{color:var(--ink-soft);margin-top:24px;font-size:16px}
+.center{text-align:center}
+
+.fx{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s ease}
+.fx.on{opacity:1;transform:none}
+
+/* ---------- nav ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:18px 28px;transition:background .4s,box-shadow .4s}
+nav.scrolled{background:rgba(23,24,35,.9);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.brand{font-family:var(--latin);font-size:17px;letter-spacing:.28em;font-weight:500;color:var(--paper)}
+.nav-cta{background:var(--gold);color:#fff;padding:10px 24px;border-radius:999px;font-size:13.5px;letter-spacing:.12em;font-weight:700;transition:background .3s}
+.nav-cta:hover{background:var(--gold-deep)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--paper);overflow:hidden;
+background:linear-gradient(180deg,#131420 0%,#1d1e30 34%,#3a3350 62%,#6d5a75 84%,#a98d92 100%)}
+.hero::before{content:"";position:absolute;inset:0;
+background:
+ radial-gradient(ellipse 90% 34% at 50% 104%,rgba(233,207,175,.32),transparent 70%),
+ radial-gradient(ellipse 60% 24% at 50% 96%,rgba(255,232,200,.18),transparent 70%);
+pointer-events:none}
+.ridge{position:absolute;left:0;right:0;bottom:0;pointer-events:none;opacity:.55}
+.ridge svg{display:block;width:100%;height:180px}
+.hero-inner{position:relative;z-index:2;padding:130px 24px 150px;max-width:840px}
+.hero-date{font-family:var(--latin);font-size:13px;letter-spacing:.4em;text-transform:uppercase;opacity:.75;margin-bottom:30px}
+.hero-title{font-family:var(--latin);font-weight:400;font-size:clamp(40px,8vw,72px);letter-spacing:.14em;line-height:1.25}
+.hero-title span{display:block;font-family:var(--serif);font-size:clamp(15px,2.4vw,19px);letter-spacing:.3em;margin-top:22px;opacity:.9}
+.hero-copy{margin-top:44px;font-family:var(--serif);font-size:clamp(19px,3.2vw,27px);line-height:2.1;letter-spacing:.1em}
+.hero-copy em{font-style:normal;color:#e8cf9e}
+.hero-sub{margin-top:26px;font-size:clamp(13.5px,1.9vw,15.5px);letter-spacing:.14em;opacity:.85}
+.hero-badges{margin-top:40px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.badge{border:1px solid rgba(245,244,246,.35);border-radius:999px;padding:9px 22px;font-size:13px;letter-spacing:.14em}
+.badge strong{color:#e8cf9e;font-weight:700}
+.hero-cta{display:inline-block;margin-top:44px;background:rgba(245,244,246,.97);color:#4c3f63;font-weight:700;letter-spacing:.16em;padding:18px 52px;border-radius:999px;font-size:15px;transition:transform .3s,box-shadow .3s}
+.hero-cta:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(0,0,0,.35)}
+.scroll-hint{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);z-index:2;font-family:var(--latin);font-size:11px;letter-spacing:.35em;opacity:.6;color:var(--paper)}
+.scroll-hint::after{content:"";display:block;width:1px;height:32px;background:var(--paper);margin:10px auto 0;animation:drip 2.2s ease-in-out infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media(max-width:640px){.hero-sub br{display:none}}
+
+/* ---------- empathy ---------- */
+.empathy{background:var(--paper)}
+.check-list{margin-top:44px;display:grid;gap:15px}
+.check{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid rgba(43,42,51,.08);border-radius:14px;padding:22px 26px;font-size:15.5px;box-shadow:0 2px 12px rgba(43,42,51,.04)}
+.check .dot{flex:none;width:26px;height:26px;border-radius:50%;background:var(--paper-deep);color:var(--gold-deep);display:grid;place-items:center;font-size:13px;margin-top:4px}
+.empathy-close{margin-top:52px;font-family:var(--serif);font-size:clamp(19px,3vw,24px);line-height:2.1;letter-spacing:.08em;text-align:center}
+.empathy-close strong{color:var(--gold-deep);font-weight:600}
+
+/* ---------- after ---------- */
+.after{background:linear-gradient(180deg,var(--paper-deep) 0%,var(--paper) 100%)}
+.after-grid{margin-top:60px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:760px){.after-grid{grid-template-columns:1fr}}
+.after-card{background:#fff;border:1px solid rgba(43,42,51,.08);border-radius:20px;padding:38px 32px;box-shadow:0 4px 20px rgba(43,42,51,.05);position:relative;overflow:hidden}
+.after-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--gold),rgba(185,152,94,.2))}
+.after-from{font-size:12.5px;letter-spacing:.14em;color:var(--ink-soft)}
+.after-from s{text-decoration-color:rgba(93,91,107,.5)}
+.after-card h3{font-family:var(--serif);font-size:20px;font-weight:600;letter-spacing:.06em;margin-top:10px;color:var(--ink)}
+.after-card h3 em{font-style:normal;color:var(--gold-deep)}
+.after-card p{font-size:14px;color:var(--ink-soft);margin-top:12px}
+
+/* ---------- concept (dark) ---------- */
+.concept{background:var(--night);color:var(--paper)}
+.concept .lead{color:rgba(245,244,246,.72)}
+.ratio{margin:64px auto 0;max-width:640px}
+.ratio-bar{display:flex;height:54px;border-radius:999px;overflow:hidden;border:1px solid rgba(245,244,246,.18)}
+.ratio-theory{flex:2;background:rgba(245,244,246,.1);display:grid;place-items:center;font-size:13px;letter-spacing:.12em}
+.ratio-practice{flex:8;background:linear-gradient(90deg,rgba(185,152,94,.85),rgba(185,152,94,.55));display:grid;place-items:center;font-size:13.5px;letter-spacing:.14em;color:#fff;font-weight:700}
+.ratio-note{text-align:center;margin-top:18px;font-size:13.5px;color:rgba(245,244,246,.6);letter-spacing:.08em}
+.pillars{margin-top:70px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:820px){.pillars{grid-template-columns:1fr}}
+.pillar{background:rgba(245,244,246,.05);border:1px solid rgba(245,244,246,.14);border-radius:18px;padding:38px 30px;transition:transform .4s,border-color .4s}
+.pillar:hover{transform:translateY(-6px);border-color:rgba(185,152,94,.55)}
+.pillar-num{font-family:var(--latin);font-size:14px;letter-spacing:.3em;color:var(--gold)}
+.pillar h3{font-family:var(--serif);font-size:20px;font-weight:600;margin:16px 0 14px;line-height:1.7;letter-spacing:.05em}
+.pillar p{font-size:14.5px;color:rgba(245,244,246,.78);line-height:2}
+
+/* ---------- journey arc ---------- */
+.arc{background:linear-gradient(180deg,var(--paper) 0%,var(--paper-deep) 100%)}
+.arc-steps{margin-top:64px;display:grid;gap:26px}
+.arc-card{display:grid;grid-template-columns:150px 1fr;gap:30px;background:#fff;border:1px solid rgba(43,42,51,.08);border-radius:20px;padding:40px 38px;box-shadow:0 4px 20px rgba(43,42,51,.05)}
+@media(max-width:680px){.arc-card{grid-template-columns:1fr;gap:16px;padding:32px 26px}}
+.arc-when{border-right:1px solid rgba(185,152,94,.3);padding-right:24px}
+@media(max-width:680px){.arc-when{border-right:none;border-bottom:1px solid rgba(185,152,94,.3);padding:0 0 14px}}
+.arc-no{font-family:var(--latin);font-size:13px;letter-spacing:.3em;color:var(--gold-deep);text-transform:uppercase}
+.arc-date{font-family:var(--latin);font-size:24px;letter-spacing:.05em;margin-top:6px}
+.arc-date small{font-size:.55em;color:var(--ink-soft)}
+.arc-card h3{font-family:var(--serif);font-size:clamp(21px,3vw,26px);font-weight:600;letter-spacing:.1em}
+.arc-card h3 small{font-family:var(--latin);display:block;font-size:12px;letter-spacing:.28em;color:var(--gold-deep);margin-bottom:8px;text-transform:uppercase}
+.arc-card p{font-size:14.5px;color:var(--ink-soft);margin-top:12px}
+.arc-q{margin-top:18px;background:var(--paper);border-left:2px solid var(--gold);border-radius:0 10px 10px 0;padding:14px 20px;font-family:var(--serif);font-size:14.5px;letter-spacing:.05em;color:var(--ink)}
+.arc-q span{display:block;font-size:11.5px;font-family:var(--sans);letter-spacing:.2em;color:var(--gold-deep);margin-bottom:4px}
+
+/* ---------- 90min flow ---------- */
+.flow{background:var(--paper)}
+.flow-steps{margin-top:56px;display:grid;gap:0;max-width:680px;margin-left:auto;margin-right:auto}
+.step{display:grid;grid-template-columns:88px 1fr;gap:26px;position:relative;padding-bottom:40px}
+.step:last-child{padding-bottom:0}
+.step::before{content:"";position:absolute;left:43px;top:64px;bottom:0;width:1px;background:rgba(185,152,94,.35)}
+.step:last-child::before{display:none}
+.step-time{width:88px;height:64px;border-radius:14px;background:#fff;border:1px solid rgba(185,152,94,.3);display:grid;place-items:center;font-family:var(--latin);font-size:15px;letter-spacing:.04em;color:var(--gold-deep);box-shadow:0 4px 14px rgba(43,42,51,.05);text-align:center;line-height:1.3}
+.step h3{font-family:var(--serif);font-size:18px;font-weight:600;letter-spacing:.06em;padding-top:4px}
+.step p{color:var(--ink-soft);font-size:14px;margin-top:6px;max-width:520px}
+
+/* ---------- between (dark) ---------- */
+.between{background:var(--dusk);color:var(--paper)}
+.between .lead{color:rgba(245,244,246,.72)}
+.week{margin-top:60px;display:grid;grid-template-columns:repeat(7,1fr);gap:8px;max-width:760px;margin-left:auto;margin-right:auto}
+@media(max-width:640px){.week{grid-template-columns:repeat(7,1fr);gap:5px}}
+.day{aspect-ratio:1/1.15;border-radius:12px;border:1px solid rgba(245,244,246,.14);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:11px;letter-spacing:.08em;color:rgba(245,244,246,.65);padding:4px}
+.day em{font-style:normal;font-family:var(--latin);font-size:14px;color:rgba(245,244,246,.85)}
+.day.live{background:rgba(185,152,94,.22);border-color:rgba(185,152,94,.6);color:#eed9ab}
+.day.live em{color:#eed9ab}
+.week-note{margin-top:16px;text-align:center;font-size:12.5px;letter-spacing:.1em;color:rgba(245,244,246,.55)}
+.between-cards{margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:720px){.between-cards{grid-template-columns:1fr}}
+.between-card{background:rgba(245,244,246,.05);border:1px solid rgba(245,244,246,.14);border-radius:18px;padding:36px 30px}
+.between-card h3{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:.06em;margin-bottom:12px}
+.between-card p{font-size:14.5px;color:rgba(245,244,246,.78)}
+
+/* ---------- for whom ---------- */
+.fit{background:var(--paper)}
+.fit-grid{margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media(max-width:760px){.fit-grid{grid-template-columns:1fr}}
+.fit-col{border-radius:20px;padding:40px 34px}
+.fit-col.yes{background:#fff;border:1px solid rgba(185,152,94,.35);box-shadow:0 6px 24px rgba(43,42,51,.06)}
+.fit-col.no{background:var(--paper-deep);border:1px solid rgba(43,42,51,.06)}
+.fit-col h3{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:.08em;margin-bottom:22px}
+.fit-col.yes h3{color:var(--gold-deep)}
+.fit-col.no h3{color:var(--ink-soft)}
+.fit-col ul{list-style:none;display:grid;gap:14px}
+.fit-col li{position:relative;padding-left:26px;font-size:14.5px;color:var(--ink-soft)}
+.fit-col.yes li::before{content:"";position:absolute;left:2px;top:11px;width:12px;height:6px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+.fit-col.no li::before{content:"";position:absolute;left:4px;top:13px;width:10px;height:1.5px;background:var(--ink-soft);opacity:.6}
+
+/* ---------- guide ---------- */
+.guide{background:linear-gradient(180deg,var(--paper) 0%,var(--paper-deep) 100%)}
+.guide-card{margin-top:56px;display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:start}
+@media(max-width:760px){.guide-card{grid-template-columns:1fr;gap:28px}}
+.guide-photo{border-radius:20px;overflow:hidden;box-shadow:0 14px 40px rgba(43,42,51,.16)}
+.guide-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/3.6}
+.guide-name{font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:.1em}
+.guide-name small{display:block;font-family:var(--latin);font-size:12px;letter-spacing:.3em;color:var(--gold-deep);margin-top:6px;text-transform:uppercase}
+.guide-bio{margin-top:22px;font-size:14.5px;color:var(--ink-soft)}
+.guide-bio p+p{margin-top:14px}
+
+/* ---------- price ---------- */
+.price{background:var(--night);color:var(--paper)}
+.price .lead{color:rgba(245,244,246,.72)}
+.price-card{margin:60px auto 0;max-width:620px;background:rgba(245,244,246,.04);border:1px solid rgba(185,152,94,.4);border-radius:26px;padding:58px 42px 50px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+@media(max-width:560px){.price-card{padding:44px 26px 40px}}
+.price-label{font-size:13px;letter-spacing:.24em;color:var(--gold);font-weight:700}
+.price-num{font-family:var(--latin);font-size:clamp(52px,9vw,72px);line-height:1.1;margin-top:12px;color:#fff}
+.price-num small{font-size:.3em;color:rgba(245,244,246,.6);letter-spacing:.1em}
+.price-meta{margin-top:20px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.meta-chip{border:1px solid rgba(245,244,246,.25);border-radius:999px;padding:8px 18px;font-size:12.5px;letter-spacing:.1em;color:rgba(245,244,246,.85)}
+.price-inc{margin-top:38px;text-align:left;display:grid;gap:13px;border-top:1px solid rgba(245,244,246,.14);padding-top:34px}
+.inc{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;color:rgba(245,244,246,.88)}
+.inc .ok{flex:none;width:22px;height:22px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font-size:12px;margin-top:5px}
+.inc small{display:block;color:rgba(245,244,246,.55);font-size:12.5px}
+.price-cta{display:inline-block;margin-top:36px;background:var(--gold);color:#fff;font-weight:700;letter-spacing:.16em;padding:18px 52px;border-radius:999px;font-size:15px;transition:background .3s,transform .3s}
+.price-cta:hover{background:var(--gold-deep);transform:translateY(-2px)}
+.price-note{margin-top:24px;font-size:12.5px;color:rgba(245,244,246,.55);letter-spacing:.06em}
+.seats{margin-top:34px;display:flex;justify-content:center;gap:10px}
+.seat{width:34px;height:34px;border-radius:50%;border:1px solid rgba(185,152,94,.6);display:grid;place-items:center;font-family:var(--latin);font-size:13px;color:var(--gold)}
+.seats-note{margin-top:12px;font-size:12.5px;letter-spacing:.16em;color:rgba(245,244,246,.6)}
+
+/* ---------- faq ---------- */
+.faq{background:var(--paper)}
+.faq-list{margin-top:52px;display:grid;gap:14px;max-width:760px;margin-left:auto;margin-right:auto}
+details{background:#fff;border:1px solid rgba(43,42,51,.08);border-radius:14px;padding:0;overflow:hidden}
+summary{cursor:pointer;list-style:none;padding:22px 26px;font-weight:700;font-size:15px;letter-spacing:.04em;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--latin);font-size:22px;color:var(--gold-deep);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+.faq-a{padding:0 26px 24px;font-size:14.5px;color:var(--ink-soft)}
+
+/* ---------- closing ---------- */
+.closing{position:relative;background:linear-gradient(180deg,#131420 0%,#232435 55%,#4a3f5c 100%);color:var(--paper);text-align:center;overflow:hidden}
+.closing::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 30% at 50% 100%,rgba(233,207,158,.25),transparent 70%);pointer-events:none}
+.closing-inner{position:relative;z-index:2}
+.closing-msg{font-family:var(--serif);font-size:clamp(20px,3.6vw,30px);line-height:2.2;letter-spacing:.1em}
+.closing-msg em{font-style:normal;color:#e8cf9e}
+.closing-cta{display:inline-block;margin-top:52px;background:rgba(245,244,246,.97);color:#4c3f63;font-weight:700;letter-spacing:.16em;padding:18px 54px;border-radius:999px;font-size:15px;transition:transform .3s,box-shadow .3s}
+.closing-cta:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(0,0,0,.35)}
+.closing-deadline{margin-top:22px;font-size:13px;letter-spacing:.18em;opacity:.75}
+
+footer{background:var(--night);color:rgba(245,244,246,.55);text-align:center;padding:44px 24px;font-size:12.5px;letter-spacing:.12em}
+footer .brand-f{font-family:var(--latin);letter-spacing:.3em;font-size:14px;color:rgba(245,244,246,.8);margin-bottom:8px}
+footer a{text-decoration:underline;text-underline-offset:3px}
+
+/* sticky mobile CTA */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:90;display:none;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(23,24,35,.92);backdrop-filter:blur(10px)}
+.sticky-cta a{display:block;text-align:center;background:var(--gold);color:#fff;font-weight:700;letter-spacing:.14em;padding:15px;border-radius:999px;font-size:14.5px}
+@media(max-width:640px){.sticky-cta.show{display:block}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="brand">INNER AWAKE JOURNEY</div>
+  <a class="nav-cta" href="#price">申し込む</a>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="hero-inner">
+    <h1 class="hero-title">Inner Awake Journey
+      <span>実践と内観の、1ヶ月のジャーニー</span>
+    </h1>
+    <p class="hero-copy">外側を頑張り続けたあなたが、<br><em>内側に還る、1ヶ月</em>。</p>
+    <p class="hero-sub">呼吸と瞑想の実践で自分を知り、外側に振り回されない自分へ。<br>勇気を持って動き出すための、実践と内観の場です。</p>
+    <div class="hero-badges">
+      <div class="badge">全3回＋1ヶ月の伴走</div>
+      <div class="badge">日曜の朝 10:00〜12:00</div>
+      <div class="badge">オンライン開催</div>
+    </div>
+    <a class="hero-cta" href="#price">ジャーニーに参加する</a>
+  </div>
+  <div class="ridge">
+    <svg viewBox="0 0 1440 180" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,120 L180,70 L340,130 L520,50 L700,120 L880,60 L1060,130 L1240,80 L1440,110 L1440,180 L0,180 Z" fill="rgba(19,20,32,.55)"/>
+      <path d="M0,150 L220,110 L420,155 L640,100 L860,150 L1080,105 L1280,150 L1440,125 L1440,180 L0,180 Z" fill="rgba(19,20,32,.85)"/>
+    </svg>
+  </div>
+  <div class="scroll-hint">SCROLL</div>
+</header>
+
+<!-- ================= EMPATHY ================= -->
+<section class="section empathy">
+  <div class="narrow fx">
+    <p class="eyebrow">Why now</p>
+    <h2 class="h2">頑張っているのに、<br>満たされない。</h2>
+    <p class="lead">仕事も、人間関係も、ちゃんとやってきた。それなのに、ふとした瞬間に空っぽな感じがする。もしそうなら、それは外側ではなく、内側に目を向けるサインです。</p>
+    <div class="check-list">
+      <div class="check"><div class="dot">1</div><div>周りの期待に応えて頑張ってきたのに、<strong>なぜか満たされない</strong></div></div>
+      <div class="check"><div class="dot">2</div><div>本当はどうしたいのか、<strong>自分の気持ちがわからなく</strong>なっている</div></div>
+      <div class="check"><div class="dot">3</div><div>変わりたいと思っているのに、<strong>勇気が出なくて一歩が踏み出せない</strong></div></div>
+      <div class="check"><div class="dot">4</div><div>人の評価やSNSの情報に振り回されて、<strong>心が休まらない</strong></div></div>
+    </div>
+    <p class="empathy-close fx">足りていないのは、頑張りではありません。<br><strong>自分の内側の声を聞く時間</strong>です。</p>
+  </div>
+</section>
+
+<!-- ================= AFTER ================= -->
+<section class="section after">
+  <div class="wrap">
+    <div class="narrow center fx" style="padding:0">
+      <p class="eyebrow">After the journey</p>
+      <h2 class="h2">1ヶ月後、あなたは<br>こう変わっていく。</h2>
+      <p class="lead">このジャーニーのゴールは、瞑想が上手になることではありません。内側が整った先にある、あなた自身の変化です。</p>
+    </div>
+    <div class="after-grid">
+      <div class="after-card fx">
+        <p class="after-from"><s>誰かの正解に合わせて生きる</s></p>
+        <h3><em>自然体</em>で生きられるようになる</h3>
+        <p>呼吸と瞑想で内側が整うと、無理に取り繕う必要がなくなります。人の目より先に、自分の感覚で選べるようになっていきます。</p>
+      </div>
+      <div class="after-card fx">
+        <p class="after-from"><s>出来事や人の言葉に心が揺れる</s></p>
+        <h3>外側に<em>振り回されなく</em>なる</h3>
+        <p>神経系が整うと、出来事と自分の間に少し距離が生まれます。同じことが起きても、揺れて終わるのではなく、選んで動けるようになります。</p>
+      </div>
+      <div class="after-card fx">
+        <p class="after-from"><s>変わりたいのに、一歩が出ない</s></p>
+        <h3><em>勇気を持って</em>行動できるようになる</h3>
+        <p>本音が言葉になると、行動は自然に始まります。ジャーナリングとシェアで「本当はこうしたい」を確かめた人から、動き出していきます。</p>
+      </div>
+      <div class="after-card fx">
+        <p class="after-from"><s>今の環境に、なんとなく留まり続ける</s></p>
+        <h3>環境を変える<em>決断</em>ができる</h3>
+        <p>内側が定まると、決断は怖いものではなくなります。仕事、住む場所、人間関係。自分の軸で選び直す力が育ちます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY INNER ================= -->
+<section class="section concept">
+  <div class="wrap">
+    <div class="narrow center fx" style="padding:0">
+      <p class="eyebrow">Why inner work</p>
+      <h2 class="h2">なぜ、外側ではなく<br>内側を整えるのか。</h2>
+      <p class="lead">情報も、やるべきことも、もう十分に持っているはずです。それでも変われないのは、頑張りが足りないからではありません。外にばかり向いていた意識を、一度、内側に戻す。ただそれだけで、見える景色が変わっていきます。</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar fx">
+        <p class="pillar-num">01</p>
+        <h3>頭の中の音量を、下げる</h3>
+        <p>通知や人の評価に追われ続けると、心はいつも緊張したまま。呼吸をゆっくり整えると、体が安心を思い出し、頭の中のノイズが静かに引いていきます。まず、ここから。</p>
+      </div>
+      <div class="pillar fx">
+        <p class="pillar-num">02</p>
+        <h3>自分の本音を、聞く</h3>
+        <p>忙しさの下には、いつも小さな本音が埋もれています。静けさの中でそれに耳をすませ、言葉にする。これが内観です。本当はどうしたいのかがわかると、迷いが減っていきます。</p>
+      </div>
+      <div class="pillar fx">
+        <p class="pillar-num">03</p>
+        <h3>整えてから、動く</h3>
+        <p>成果を出し続ける人ほど、気合いで乗り切ろうとしません。まず呼吸で自分を整え、ノイズの少ない状態から動く。頑張るのではなく、力の出る状態に戻ってから動くのです。</p>
+      </div>
+    </div>
+    <p class="empathy-close fx" style="color:var(--paper)">整えて、観て、動き出す。<br>この順番だけで、人生はやさしく動き始めます。</p>
+    <div class="fx" style="text-align:center;margin-top:38px"><a href="why-inner-work.html" style="display:inline-block;border:1px solid rgba(233,207,158,.55);color:#e8cf9e;padding:14px 30px;border-radius:999px;font-size:13.5px;letter-spacing:.1em;transition:background .3s">なぜ内観と神経系が大切なのか、もう少し詳しく　→</a></div>
+  </div>
+</section>
+
+<!-- ================= ARC ================= -->
+<section class="section arc">
+  <div class="wrap">
+    <div class="narrow center fx" style="padding:0">
+      <p class="eyebrow">Journey</p>
+      <h2 class="h2">整える。観る。動き出す。</h2>
+      <p class="lead">全3回は、ひとつづきの流れになっています。まず心と体を整えて、揺れない土台をつくる。次に、自分の本音を深く観る。そして最後は、行動へ。内側から始まって、あなたの現実が動き出すまでの3週間です。</p>
+    </div>
+    <div class="arc-steps">
+      <div class="arc-card fx">
+        <div class="arc-when">
+          <p class="arc-no">Session 01</p>
+          <p class="arc-date">8.16 <small>sun</small></p>
+        </div>
+        <div>
+          <h3><small>Regulate</small>整える</h3>
+          <p>頑張り続けてきた心と体を、まずゆるめるところから。ブレスワークで神経系が整うと「安心している状態」を体が思い出します。外側に振り回されない自分の、土台ができる回です。</p>
+          <div class="arc-q"><span>この回の問い</span>今、体は何を感じていますか。この1ヶ月で、何を手放したいですか。</div>
+        </div>
+      </div>
+      <div class="arc-card fx">
+        <div class="arc-when">
+          <p class="arc-no">Session 02</p>
+          <p class="arc-date">8.23 <small>sun</small></p>
+        </div>
+        <div>
+          <h3><small>Observe</small>観る</h3>
+          <p>自分を知る回。瞑想を深めて、思考の奥にある本音に触れていきます。「本当はどうしたいのか」がわからなくなっていた人ほど、静けさの中で聞こえてくる声があります。焦らず、裁かず、ただ観ます。</p>
+          <div class="arc-q"><span>この回の問い</span>本当は、どうなりたいですか。何があなたを満たしますか。</div>
+        </div>
+      </div>
+      <div class="arc-card fx">
+        <div class="arc-when">
+          <p class="arc-no">Session 03</p>
+          <p class="arc-date">8.30 <small>sun</small></p>
+        </div>
+        <div>
+          <h3><small>Move</small>動き出す</h3>
+          <p>気づきを、勇気ある一歩に変える回。この1ヶ月で見えた本音を、これからの行動に落とし込みます。最後は一人ずつ、仲間の前で宣言。言葉にした瞬間から、あなたの現実が動き始めます。</p>
+          <div class="arc-q"><span>この回の問い</span>この期間で気づいたことは何ですか。明日から、何を変えますか。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 90MIN FLOW ================= -->
+<section class="section flow">
+  <div class="wrap">
+    <div class="narrow center fx" style="padding:0">
+      <p class="eyebrow">Session flow</p>
+      <h2 class="h2">ある日曜日の、120分。</h2>
+      <p class="lead">毎回、この流れで進みます。書いてから話す。この順番が、内観を深くします。</p>
+    </div>
+    <div class="flow-steps">
+      <div class="step fx">
+        <div class="step-time">10分</div>
+        <div><h3>チェックイン</h3><p>今の心と体の状態を、一言ずつ。ここから場が始まります。</p></div>
+      </div>
+      <div class="step fx">
+        <div class="step-time">15分</div>
+        <div><h3>その日のテーマ</h3><p>理論はここだけ。その日の実践に必要なことだけを、シンプルに。</p></div>
+      </div>
+      <div class="step fx">
+        <div class="step-time">60分</div>
+        <div><h3>ブレスワークと瞑想</h3><p>セッションの中心。呼吸で神経系をゆるめ、瞑想で内側へ深く潜ります。120分になったぶん、ここをいちばん贅沢に使います。</p></div>
+      </div>
+      <div class="step fx">
+        <div class="step-time">15分</div>
+        <div><h3>ジャーナリング</h3><p>問いを受け取り、感じたことを書き出します。まず自分と向き合う時間。</p></div>
+      </div>
+      <div class="step fx">
+        <div class="step-time">20分</div>
+        <div><h3>シェアリング</h3><p>一人一人に問いかけ、仲間と聞き合います。最後に次週までのホームプラクティスをお渡しして終了。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BETWEEN ================= -->
+<section class="section between">
+  <div class="wrap">
+    <div class="narrow center fx" style="padding:0">
+      <p class="eyebrow">Between sessions</p>
+      <h2 class="h2">セッションのない日も、<br>ジャーニーは続いていく。</h2>
+      <p class="lead">全3回の講座ではなく、1ヶ月まるごとのジャーニーです。日々の実践と気づきを、参加者だけのグループチャットで分かち合いながら進みます。</p>
+    </div>
+    <div class="week fx">
+      <div class="day live"><em>日</em>ライブ</div>
+      <div class="day"><em>月</em>実践</div>
+      <div class="day"><em>火</em>実践</div>
+      <div class="day"><em>水</em>問い</div>
+      <div class="day"><em>木</em>実践</div>
+      <div class="day"><em>金</em>シェア</div>
+      <div class="day"><em>土</em>実践</div>
+    </div>
+    <p class="week-note">1週間のイメージ。日曜のライブセッションを起点に、日々の実践が続きます</p>
+    <div class="between-cards">
+      <div class="between-card fx">
+        <h3>参加者だけのグループチャット</h3>
+        <p>日々の気づきや変化を、いつでもシェアできる場所。仲間の言葉に触れるたび、自分の実践にも火が灯ります。週の途中には、こちらから小さな問いも投げかけます。</p>
+      </div>
+      <div class="between-card fx">
+        <h3>ホームプラクティス</h3>
+        <p>毎回のセッションの終わりに、次週までのシンプルな実践をお渡しします。一人では続かなかった習慣が、仲間と一緒なら続いていきます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FIT ================= -->
+<section class="section fit">
+  <div class="wrap">
+    <div class="narrow center fx" style="padding:0">
+      <p class="eyebrow">For whom</p>
+      <h2 class="h2">全員の声が、届く場です。</h2>
+      <p class="lead">一人一人に問いかけ、全員とじっくり向き合える場にしたいと思っています。だからこそ、合う人に届いてほしいのです。</p>
+    </div>
+    <div class="fit-grid">
+      <div class="fit-col yes fx">
+        <h3>こんなあなたに来てほしい</h3>
+        <ul>
+          <li>自分のことを、もっと深く知りたい</li>
+          <li>頑張りすぎて、満たされない感覚がある</li>
+          <li>勇気を持って行動したいのに、一歩が出ない</li>
+          <li>人の評価や情報に、振り回されやすい</li>
+          <li>内側を整えて、自然体で生きたい</li>
+        </ul>
+      </div>
+      <div class="fit-col no fx">
+        <h3>こんな方には向きません</h3>
+        <ul>
+          <li>たくさんの知識やノウハウを集めたい</li>
+          <li>聞いているだけで変わりたい</li>
+          <li>自分と向き合うつもりはない</li>
+          <li>1ヶ月の実践に時間を使えない</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GUIDE ================= -->
+<section class="section guide">
+  <div class="wrap">
+    <div class="narrow center fx" style="padding:0">
+      <p class="eyebrow">Guide</p>
+      <h2 class="h2">案内人</h2>
+    </div>
+    <div class="guide-card">
+      <div class="guide-photo fx"><img src="profile.jpg" alt="慎クリシュナ"></div>
+      <div class="fx">
+        <h3 class="guide-name">慎 クリシュナ<small>Shanta Yoga 主宰</small></h3>
+        <div class="guide-bio">
+          <p>本場インドで数多くのクラスを自ら体験・体感し、呼吸法と瞑想を軸にしたヨーガを伝えています。ポーズの完成度を競わない、内側に還るための実践。朝の瞑想クラス「Shanta Yoga」を主宰し、日々の実践に伴走してきました。</p>
+          <p>瞑想の真髄実践講座を重ねる中で確信したのは、人が変わるのは知識を得た時ではなく、実践し、感じたことを言葉にして、聞いてもらえた時だということ。知識を渡すより、あなたの内側の声が聞こえる場を整えること。それがこのジャーニーでのわたしの役割です。</p>
+          <p><a href="https://shinkri.github.io/shanta-yoga-site/" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px;color:var(--gold-deep)">Shanta Yogaについてはこちら</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICE ================= -->
+<section class="section price" id="price">
+  <div class="wrap">
+    <div class="narrow center fx" style="padding:0">
+      <p class="eyebrow">Join</p>
+      <h2 class="h2">開催概要</h2>
+    </div>
+    <div class="price-card fx">
+      <p class="price-label">INNER AWAKE JOURNEY 全3回＋1ヶ月の伴走</p>
+      <p class="price-num">¥50,000<small>（税込）</small></p>
+      <div class="price-meta">
+        <span class="meta-chip">8月16日・23日・30日（日）</span>
+        <span class="meta-chip">朝10:00〜12:00</span>
+        <span class="meta-chip">オンライン（Zoom）</span>
+      </div>
+      <div class="price-inc">
+        <div class="inc"><div class="ok">1</div><div>ライブセッション 全3回（各120分）<small>ブレスワーク・瞑想・ジャーナリング・シェアリング</small></div></div>
+        <div class="inc"><div class="ok">2</div><div>参加者限定グループチャット（1ヶ月間）<small>日々の気づきのシェアと、週の途中の問いかけ</small></div></div>
+        <div class="inc"><div class="ok">3</div><div>毎週のホームプラクティス<small>次のセッションまでの、シンプルな実践課題</small></div></div>
+        <div class="inc"><div class="ok">4</div><div>一人一人への問いかけ<small>あなたと、丁寧に向き合う時間</small></div></div>
+      </div>
+      <a class="price-cta" href="https://pranicwellness.stores.jp/" target="_blank" rel="noopener">ジャーニーに参加する</a>
+      <p class="price-note">クレジットカード決済に対応しています</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section faq">
+  <div class="wrap">
+    <div class="narrow center fx" style="padding:0">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="h2">よくあるご質問</h2>
+    </div>
+    <div class="faq-list fx">
+      <details>
+        <summary>瞑想も呼吸法も初心者ですが、参加できますか？</summary>
+        <p class="faq-a">はい、大丈夫です。難しいテクニックは使いません。必要なことはその場でお伝えしますし、経験よりも「実践したい」という気持ちのほうがずっと大切です。</p>
+      </details>
+      <details>
+        <summary>自分のことを話すのが得意ではありません。</summary>
+        <p class="faq-a">無理に話す必要はありません。まずジャーナリングで書いてから、話したい範囲でシェアする流れなので、少しずつで大丈夫です。6名だけの安心できる場を、丁寧につくります。</p>
+      </details>
+      <details>
+        <summary>日程が合わない回がありそうです。</summary>
+        <p class="faq-a">全3回はひとつづきの流れなので、できる限りライブでの参加をおすすめしています。参加が難しい回がある場合は、申し込み前にInstagramのDMでご相談ください。</p>
+      </details>
+      <details>
+        <summary>参加に必要なものはありますか？</summary>
+        <p class="faq-a">静かに過ごせる場所と、Zoomに接続できる環境、書くためのノートとペンがあれば十分です。カメラはオンでの参加をお願いしています。</p>
+      </details>
+      <details>
+        <summary>支払い方法を教えてください。</summary>
+        <p class="faq-a">オンラインストアからのクレジットカード決済です。申し込みが確認でき次第、ご案内をお送りします。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CLOSING ================= -->
+<section class="section closing">
+  <div class="narrow closing-inner fx">
+    <p class="closing-msg">外側を頑張る人生から、<br><em>内側から動き出す人生へ。</em><br>その入口が、この1ヶ月です。</p>
+    <a class="closing-cta" href="#price">ジャーニーに参加する</a>
+    <p class="closing-deadline">8月16日（日）朝10時、開講</p>
+  </div>
+</section>
+
+<footer>
+  <p class="brand-f">INNER AWAKE JOURNEY</p>
+  <p>presented by <a href="https://shinkri.github.io/shanta-yoga-site/" target="_blank" rel="noopener">Shanta Yoga</a>　慎クリシュナ</p>
+</footer>
+
+<div class="sticky-cta" id="stickyCta"><a href="#price">ジャーニーに参加する</a></div>
+
+<script>
+const nav=document.getElementById('nav');
+const sticky=document.getElementById('stickyCta');
+const hero=document.querySelector('.hero');
+window.addEventListener('scroll',()=>{
+  const y=window.scrollY;
+  nav.classList.toggle('scrolled',y>40);
+  sticky.classList.toggle('show',y>hero.offsetHeight*0.7);
+},{passive:true});
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.fx').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
