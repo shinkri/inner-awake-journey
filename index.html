@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Inner Awake Journey｜呼吸で自分を整える、神経系と内観の1ヶ月</title>
-<meta name="description" content="呼吸ひとつで、自分をコントロールできるようになる。神経系の整え方と内観の実践で自分を知り、頑張りすぎなくても安心して行動できる自分へ。全4回・1ヶ月のジャーニー。8月16日開講。">
+<title>Inner Awakening Journey｜呼吸で自分を整える、神経系と内観の1ヶ月</title>
+<meta name="description" content="呼吸ひとつで、自分をコントロールできるようになる。神経系の整え方と内観の実践で自分を知り、頑張りすぎなくても安心して行動できる自分へ。全3回・1ヶ月のジャーニー。8月16日開講。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
@@ -51,7 +51,8 @@ nav.scrolled{background:rgba(23,24,35,.9);backdrop-filter:blur(10px);box-shadow:
 
 /* ---------- hero ---------- */
 .hero{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--paper);overflow:hidden;
-background:linear-gradient(180deg,#131420 0%,#1d1e30 34%,#3a3350 62%,#6d5a75 84%,#a98d92 100%)}
+background:linear-gradient(180deg,rgba(15,16,26,.72) 0%,rgba(25,24,38,.58) 34%,rgba(48,38,58,.5) 62%,rgba(80,60,72,.48) 84%,rgba(110,80,72,.42) 100%),url('hero-bg.jpg');
+background-size:cover;background-position:center 65%;background-repeat:no-repeat}
 .hero::before{content:"";position:absolute;inset:0;
 background:
  radial-gradient(ellipse 90% 34% at 50% 104%,rgba(233,207,175,.32),transparent 70%),
@@ -86,7 +87,7 @@ pointer-events:none}
 
 /* ---------- after ---------- */
 .after{background:linear-gradient(180deg,var(--paper-deep) 0%,var(--paper) 100%)}
-.after-grid{margin-top:60px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.after-grid{margin-top:60px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 @media(max-width:760px){.after-grid{grid-template-columns:1fr}}
 .after-card{background:#fff;border:1px solid rgba(43,42,51,.08);border-radius:20px;padding:38px 32px;box-shadow:0 4px 20px rgba(43,42,51,.05);position:relative;overflow:hidden}
 .after-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--gold),rgba(185,152,94,.2))}
@@ -235,22 +236,22 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 <body>
 
 <nav id="nav">
-  <div class="brand">INNER AWAKE JOURNEY</div>
+  <div class="brand">INNER AWAKENING JOURNEY</div>
   <a class="nav-cta" href="#price">申し込む</a>
 </nav>
 
 <!-- ================= HERO ================= -->
 <header class="hero">
   <div class="hero-inner">
-    <h1 class="hero-title">Inner Awake Journey
-      <span>神経系を整え、自分を知る　1ヶ月の実践</span>
+    <h1 class="hero-title">Inner Awakening Journey
+      <span>神経系を整え、自分を知る　1ヶ月プログラム</span>
     </h1>
     <p class="hero-copy">呼吸ひとつで、<br><em>自分をコントロールできる</em>ようになる。</p>
     <p class="hero-sub">神経系の整え方と内観の実践で、自分を知り、満たされていく。<br>頑張りすぎなくても、安心して行動できる自分へ。</p>
     <div class="hero-badges">
-      <div class="badge">全4回＋1ヶ月の伴走</div>
-      <div class="badge">日曜の朝 10:00〜12:00</div>
-      <div class="badge">オンライン開催</div>
+      <div class="badge">自然体で生きられる</div>
+      <div class="badge">振り回されなくなる</div>
+      <div class="badge">勇気を持って動ける</div>
     </div>
     <a class="hero-cta" href="#price">ジャーニーに参加する</a>
   </div>
@@ -273,7 +274,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
       <div class="check"><div class="dot">1</div><div>周りの期待に応えて頑張ってきたのに、<strong>なぜか満たされない</strong></div></div>
       <div class="check"><div class="dot">2</div><div>本当はどうしたいのか、<strong>自分の気持ちがわからなく</strong>なっている</div></div>
       <div class="check"><div class="dot">3</div><div>変わりたいと思っているのに、<strong>勇気が出なくて一歩が踏み出せない</strong></div></div>
-      <div class="check"><div class="dot">4</div><div>人の評価やSNSの情報に振り回されて、<strong>心が休まらない</strong></div></div>
+      <div class="check"><div class="dot">4</div><div>人からの評価やSNSの情報に振り回されて、<strong>心が休まらない</strong></div></div>
     </div>
     <p class="empathy-close fx">足りていないのは、頑張りではありません。<br><strong>自分の内側の声を聞く時間</strong>です。</p>
   </div>
@@ -302,11 +303,6 @@ footer a{text-decoration:underline;text-underline-offset:3px}
         <p class="after-from"><s>変わりたいのに、一歩が出ない</s></p>
         <h3><em>勇気を持って</em>行動できるようになる</h3>
         <p>本音が言葉になると、行動は自然に始まります。ジャーナリングとシェアで「本当はこうしたい」を確かめた人から、動き出していきます。</p>
-      </div>
-      <div class="after-card fx">
-        <p class="after-from"><s>今の環境に、なんとなく留まり続ける</s></p>
-        <h3>環境を変える<em>決断</em>ができる</h3>
-        <p>内側が定まると、決断は怖いものではなくなります。仕事、住む場所、人間関係。自分の軸で選び直す力が育ちます。</p>
       </div>
     </div>
   </div>
@@ -337,7 +333,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
         <p>成果を出し続ける人ほど、気合いで乗り切ろうとしません。まず呼吸で自分を整え、ノイズの少ない状態から動く。頑張るのではなく、力の出る状態に戻ってから動くのです。</p>
       </div>
     </div>
-    <p class="empathy-close fx" style="color:var(--paper)">整えて、観て、定めて、動き出す。<br>この順番だけで、人生はやさしく動き始めます。</p>
+    <p class="empathy-close fx" style="color:var(--paper)">整えて、観て、動き出す。<br>この順番だけで、人生はやさしく動き始めます。</p>
     <div class="fx" style="text-align:center;margin-top:38px"><a href="why-inner-work.html" style="display:inline-block;border:1px solid rgba(233,207,158,.55);color:#e8cf9e;padding:14px 30px;border-radius:999px;font-size:13.5px;letter-spacing:.1em;transition:background .3s">なぜ内観と神経系が大切なのか、もう少し詳しく　→</a></div>
   </div>
 </section>
@@ -347,8 +343,8 @@ footer a{text-decoration:underline;text-underline-offset:3px}
   <div class="wrap">
     <div class="narrow center fx" style="padding:0">
       <p class="eyebrow">Journey</p>
-      <h2 class="h2">整える。観る。定める。<br>動き出す。</h2>
-      <p class="lead">全4回は、ひとつづきの流れになっています。まず心と体を整えて、揺れない土台をつくる。次に、自分の本音を深く観る。ヨガ哲学から生き方の軸を定めて、最後は行動へ。内側から始まって、あなたの現実が動き出すまでの1ヶ月です。</p>
+      <h2 class="h2">整える。観る。<br>動き出す。</h2>
+      <p class="lead">全3回は、ひとつづきの流れになっています。まず心と体を整えて、揺れない土台をつくる。次に、自分の本音を深く観る。そして、気づきを行動へ。回数を絞った分、一回ごとに削るところがありません。内側から始まって、あなたの現実が動き出すまでの1ヶ月です。</p>
     </div>
     <div class="arc-steps">
       <div class="arc-card fx">
@@ -379,20 +375,9 @@ footer a{text-decoration:underline;text-underline-offset:3px}
           <p class="arc-date">8.30 <small>sun</small></p>
         </div>
         <div>
-          <h3><small>Align</small>定める</h3>
-          <p>数千年受け継がれてきたヨガ哲学「ヤマ・ニヤマ」を、現代の暮らしに引きつけて学びます。人にどう在るか、自分にどう在るか。10の指針に自分を照らすと、外側の正解ではなく、あなた自身の軸が言葉になっていきます。</p>
-          <div class="arc-q"><span>この回の問い</span>あなたが大切にしたい在り方は、何ですか。何をやめて、何を守りますか。</div>
-        </div>
-      </div>
-      <div class="arc-card fx">
-        <div class="arc-when">
-          <p class="arc-no">Session 04</p>
-          <p class="arc-date">9.6 <small>sun</small></p>
-        </div>
-        <div>
           <h3><small>Move</small>動き出す</h3>
-          <p>気づきを、勇気ある一歩に変える回。この1ヶ月で見えた本音と定めた軸を、これからの行動に落とし込みます。最後は一人ずつ、仲間の前で宣言。言葉にした瞬間から、あなたの現実が動き始めます。</p>
-          <div class="arc-q"><span>この回の問い</span>この1ヶ月で気づいたことは何ですか。明日から、何を変えますか。</div>
+          <p>気づきを、勇気ある一歩に変える回。ここまでで見えてきた本音を、これからの行動に落とし込みます。最後は一人ずつ、仲間の前で宣言。言葉にした瞬間から、あなたの現実が動き始めます。</p>
+          <div class="arc-q"><span>この回の問い</span>ここまでで気づいたことは何ですか。明日から、何を変えますか。</div>
         </div>
       </div>
     </div>
@@ -418,7 +403,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
       </div>
       <div class="step fx">
         <div class="step-time">60分</div>
-        <div><h3>ブレスワークと瞑想</h3><p>セッションの中心。呼吸で神経系をゆるめ、瞑想で内側へ深く潜ります。120分になったぶん、ここをいちばん贅沢に使います。</p></div>
+        <div><h3>ブレスワークと瞑想</h3><p>講座の中心。呼吸で神経系をゆるめ、瞑想で内側へ深く潜ります。120分になったぶん、ここをいちばん贅沢に使います。</p></div>
       </div>
       <div class="step fx">
         <div class="step-time">15分</div>
@@ -437,8 +422,8 @@ footer a{text-decoration:underline;text-underline-offset:3px}
   <div class="wrap">
     <div class="narrow center fx" style="padding:0">
       <p class="eyebrow">Between sessions</p>
-      <h2 class="h2">セッションのない日も、<br>ジャーニーは続いていく。</h2>
-      <p class="lead">全4回の講座ではなく、1ヶ月まるごとのジャーニーです。日々の実践と気づきを、参加者だけのオープンチャットで分かち合いながら進みます。</p>
+      <h2 class="h2">講座のない日も、<br>ジャーニーは続いていく。</h2>
+      <p class="lead">全3回の講座ではなく、1ヶ月まるごとのジャーニーです。日々の実践と気づきを、参加者だけのオープンチャットで分かち合いながら進みます。</p>
     </div>
     <div class="week fx">
       <div class="day live"><em>日</em>ライブ</div>
@@ -449,7 +434,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
       <div class="day"><em>金</em>シェア</div>
       <div class="day"><em>土</em>実践</div>
     </div>
-    <p class="week-note">1週間のイメージ。日曜のライブセッションを起点に、日々の実践が続きます</p>
+    <p class="week-note">1週間のイメージ。日曜のライブ講座を起点に、日々の実践が続きます</p>
     <div class="between-cards">
       <div class="between-card fx">
         <h3>参加者だけのオープンチャット</h3>
@@ -457,7 +442,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
       </div>
       <div class="between-card fx">
         <h3>ホームプラクティス</h3>
-        <p>毎回のセッションの終わりに、次週までのシンプルな実践をお渡しします。一人では続かなかった習慣が、仲間と一緒なら続いていきます。</p>
+        <p>毎回の講座の終わりに、次週までのシンプルな実践をお渡しします。一人では続かなかった習慣が、仲間と一緒なら続いていきます。</p>
       </div>
     </div>
   </div>
@@ -467,9 +452,9 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 <section class="section fit">
   <div class="wrap">
     <div class="narrow center fx" style="padding:0">
-      <p class="eyebrow">For whom</p>
+      <p class="eyebrow">For you</p>
       <h2 class="h2">全員の声が、届く場です。</h2>
-      <p class="lead">一人一人に問いかけ、全員とじっくり向き合える場にしたいと思っています。だからこそ、合う人に届いてほしいのです。</p>
+      <p class="lead">一人一人に問いかけ、全員とじっくり向き合える場にしたいと思っています。だからこそ、必要な人に届いてほしいのです。</p>
     </div>
     <div class="fit-grid">
       <div class="fit-col yes fx">
@@ -486,9 +471,9 @@ footer a{text-decoration:underline;text-underline-offset:3px}
         <h3>こんな方には向きません</h3>
         <ul>
           <li>たくさんの知識やノウハウを集めたい</li>
-          <li>聞いているだけで変わりたい</li>
+          <li>インプットだけしたい（実践はしたくない）</li>
           <li>自分と向き合うつもりはない</li>
-          <li>1ヶ月の実践に時間を使えない</li>
+          <li>自分は変わりたくない</li>
         </ul>
       </div>
     </div>
@@ -524,21 +509,21 @@ footer a{text-decoration:underline;text-underline-offset:3px}
       <h2 class="h2">開催概要</h2>
     </div>
     <div class="price-card fx">
-      <p class="price-label">INNER AWAKE JOURNEY 全4回＋1ヶ月の伴走</p>
+      <p class="price-label">INNER AWAKENING JOURNEY 全3回＋1ヶ月の伴走</p>
       <p class="price-num">¥63,000<small>（税込）</small></p>
       <div class="price-meta">
-        <span class="meta-chip">8月16日・23日・30日・9月6日（日）</span>
+        <span class="meta-chip">8月16日・23日・30日（日）</span>
         <span class="meta-chip">朝10:00〜12:00</span>
         <span class="meta-chip">オンライン（Zoom）</span>
       </div>
       <div class="price-inc">
-        <div class="inc"><div class="ok">1</div><div>ライブセッション 全4回（各120分）<small>ブレスワーク・瞑想・ヨガ哲学・ジャーナリング・シェアリング</small></div></div>
-        <div class="inc"><div class="ok">2</div><div>参加者だけのオープンチャット（1ヶ月間）<small>日々の気づきのシェアと、週の途中の問いかけ</small></div></div>
-        <div class="inc"><div class="ok">3</div><div>毎週のホームプラクティス<small>次のセッションまでの、シンプルな実践課題</small></div></div>
-        <div class="inc"><div class="ok">4</div><div>一人一人への問いかけ<small>あなたと、丁寧に向き合う時間</small></div></div>
+        <div class="inc"><div class="ok">1</div><div>一人一人への問いかけ<small>丁寧に向き合う、対話の時間</small></div></div>
+        <div class="inc"><div class="ok">2</div><div>ライブ講座 全3回（各120分）<small>ブレスワーク・瞑想・ジャーナリング・シェアリング</small></div></div>
+        <div class="inc"><div class="ok">3</div><div>オンラインヨガ【Shanta Yoga】受け放題<small>朝の週3回×3週間</small></div></div>
+        <div class="inc"><div class="ok">4</div><div>参加者だけのオープンチャット（1ヶ月間）<small>日々の気づきのシェアと、週の途中の問いかけ</small></div></div>
+        <div class="inc"><div class="ok">5</div><div>毎週のホームプラクティス<small>次の講座までの、シンプルな実践課題</small></div></div>
       </div>
       <a class="price-cta" href="https://pranicwellness.stores.jp/" target="_blank" rel="noopener">ジャーニーに参加する</a>
-      <p class="price-note">クレジットカード決済に対応しています</p>
     </div>
   </div>
 </section>
@@ -557,11 +542,11 @@ footer a{text-decoration:underline;text-underline-offset:3px}
       </details>
       <details>
         <summary>自分のことを話すのが得意ではありません。</summary>
-        <p class="faq-a">無理に話す必要はありません。まずジャーナリングで書いてから、話したい範囲でシェアする流れなので、少しずつで大丈夫です。6名だけの安心できる場を、丁寧につくります。</p>
+        <p class="faq-a">無理に話す必要はありません。まずジャーナリングで書いてから、話したい範囲でシェアする流れなので、少しずつで大丈夫です。安心して話せる場を、丁寧につくります。</p>
       </details>
       <details>
         <summary>日程が合わない回がありそうです。</summary>
-        <p class="faq-a">全4回はひとつづきの流れなので、できる限りライブでの参加をおすすめしています。参加が難しい回がある場合は、申し込み前にInstagramのDMでご相談ください。</p>
+        <p class="faq-a">全3回はひとつづきの流れなので、できる限りライブでの参加をおすすめしています。参加が難しい回がある場合は、申し込み前にInstagramのDMでご相談ください。</p>
       </details>
       <details>
         <summary>参加に必要なものはありますか？</summary>
@@ -571,21 +556,34 @@ footer a{text-decoration:underline;text-underline-offset:3px}
         <summary>支払い方法を教えてください。</summary>
         <p class="faq-a">オンラインストアからのクレジットカード決済です。申し込みが確認でき次第、ご案内をお送りします。</p>
       </details>
+      <details>
+        <summary>3回だけで、変化を感じられますか？</summary>
+        <p class="faq-a">はい。このジャーニーは3回で完結するように設計しています。回数を絞った分、間延びせず「整える→観る→動き出す」の一続きの変化を体で覚えられます。もっと深く自分と向き合いたくなった方向けに、3ヶ月かけてじっくり内側を育てる本講座もご用意しています。</p>
+      </details>
     </div>
+  </div>
+</section>
+
+<!-- ================= NEXT STEP ================= -->
+<section class="section" style="background:var(--paper-deep)">
+  <div class="narrow center fx" style="padding:60px 24px">
+    <p class="eyebrow">What's next</p>
+    <h2 class="h2">この1ヶ月で、<br>変化の入口に立つ。</h2>
+    <p class="lead">Inner Awakening Journeyは、それだけで完結する1ヶ月です。呼吸と内観の力を体で覚えて、行動が変わり始める。もし、もっと深く自分と向き合いたくなったら。3ヶ月かけてじっくり内側を育てる本講座も、ご用意しています。まずはこの1ヶ月で、その入口に立ってください。</p>
   </div>
 </section>
 
 <!-- ================= CLOSING ================= -->
 <section class="section closing">
   <div class="narrow closing-inner fx">
-    <p class="closing-msg">外側を頑張る人生から、<br><em>内側から動き出す人生へ。</em><br>その入口が、この1ヶ月です。</p>
+    <p class="closing-msg">外側に振り回される人生から、<br><em>内なる確信に満ちた人生へ。</em><br>その入口が、この1ヶ月です。</p>
     <a class="closing-cta" href="#price">ジャーニーに参加する</a>
     <p class="closing-deadline">8月16日（日）朝10時、開講</p>
   </div>
 </section>
 
 <footer>
-  <p class="brand-f">INNER AWAKE JOURNEY</p>
+  <p class="brand-f">INNER AWAKENING JOURNEY</p>
   <p>presented by <a href="https://shanta369.github.io/shanta-yoga-site/" target="_blank" rel="noopener">Shanta Yoga</a>　慎クリシュナ</p>
 </footer>
 
