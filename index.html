@@ -176,6 +176,23 @@ pointer-events:none}
 .fit-col.yes li::before{content:"";position:absolute;left:2px;top:11px;width:12px;height:6px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
 .fit-col.no li::before{content:"";position:absolute;left:4px;top:13px;width:10px;height:1.5px;background:var(--ink-soft);opacity:.6}
 
+/* ---------- voices ---------- */
+.voices{background:var(--night);color:var(--paper)}
+.voices .lead{color:rgba(245,244,246,.72)}
+.changes{margin:56px auto 0;max-width:720px;background:rgba(245,244,246,.05);border:1px solid rgba(185,152,94,.35);border-radius:20px;padding:38px 40px}
+@media(max-width:640px){.changes{padding:30px 24px}}
+.changes h3{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:.1em;color:var(--gold);margin-bottom:22px;text-align:center}
+.changes ul{list-style:none;display:grid;gap:15px}
+.changes li{position:relative;padding-left:30px;font-size:15.5px;letter-spacing:.03em;line-height:1.9}
+.changes li::before{content:"";position:absolute;left:4px;top:10px;width:13px;height:7px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+.voice-grid{margin-top:34px;columns:2;column-gap:22px}
+@media(max-width:760px){.voice-grid{columns:1}}
+.voice{break-inside:avoid;background:rgba(245,244,246,.06);border:1px solid rgba(245,244,246,.13);border-radius:16px;padding:28px 26px;margin-bottom:22px}
+.voice p{font-size:14.5px;line-height:2.05;color:rgba(245,244,246,.9);letter-spacing:.02em}
+.voice p+p{margin-top:14px}
+.voice .mark{display:block;font-family:var(--latin);font-size:34px;line-height:1;color:var(--gold);opacity:.55;margin-bottom:10px}
+.voices-note{margin-top:30px;text-align:center;font-size:12.5px;letter-spacing:.08em;color:rgba(245,244,246,.5)}
+
 /* ---------- guide ---------- */
 .guide{background:linear-gradient(180deg,var(--paper) 0%,var(--paper-deep) 100%)}
 .guide-card{margin-top:56px;display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:start}
@@ -465,6 +482,57 @@ footer a{text-decoration:underline;text-underline-offset:3px}
         </ul>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ================= VOICES ================= -->
+<section class="section voices">
+  <div class="wrap">
+    <div class="narrow center fx" style="padding:0">
+      <p class="eyebrow">Voices</p>
+      <h2 class="h2">実践を続けた人に、<br>起きていること。</h2>
+      <p class="lead">これまでの講座やクラスで、呼吸と瞑想を続けてきた方々に実際に起きた変化です。特別なことをしたわけではなく、毎日の実践を重ねた結果として、こうした声が届いています。</p>
+    </div>
+
+    <div class="changes fx">
+      <h3>参加者に起きた変化</h3>
+      <ul>
+        <li>仕事をすると疲れていたのに、疲れ知らずになった</li>
+        <li>子どもに怒ってばかりだったのが、格段に減った</li>
+        <li>パートナーシップが良くなった</li>
+        <li>無関心だった夫が、自分のやることを応援してくれるようになった</li>
+        <li>寝起きが軽くなった</li>
+      </ul>
+    </div>
+
+    <div class="voice-grid">
+      <div class="voice fx">
+        <span class="mark">“</span>
+        <p>最初は不安しかなかったけど、私の選択は間違っていなかったと自信を持って言えるくらいに、自分の中の軸が持てるようになりました。</p>
+        <p>今まで外側ばかりに意識があったベクトルを、自分に向ける練習を日々続けて、自分をたくさん感じることができました。</p>
+      </div>
+      <div class="voice fx">
+        <span class="mark">“</span>
+        <p>少しづつではありますが、自分軸が出来つつある気がしてます。</p>
+        <p>自分軸がへし折られる時があっても、コツコツとヨガと瞑想を続けていけば、また自分軸が構築できる。と認識しています。正にこれができたのも、日々のシャンタヨガと瞑想のお陰です。</p>
+      </div>
+      <div class="voice fx">
+        <span class="mark">“</span>
+        <p>私の実体験ですが、幼い頃から呼吸が浅いことに気付いていましたが、改善策に出会えずでした。</p>
+        <p>瞑想を実践することで、初めの頃より、吐く息が自然に長くなってきました。</p>
+      </div>
+      <div class="voice fx">
+        <span class="mark">“</span>
+        <p>1人では難しく、不安なことも、皆さんと一緒に学べて成長できる。この環境にいられることに感謝しかないです。</p>
+      </div>
+      <div class="voice fx">
+        <span class="mark">“</span>
+        <p>いつもクラスの最後に、1人1人が自分の言葉で感じたこと、思っていることを共有する時間が、とっても緊張するけれど大好きな時間でした。</p>
+        <p>「あ、そういう感じ方もあるんだ」とか、「なるほど、同じだ」とか、「めちゃくちゃわかる」とか。結局、自分はどう感じているかな？と内側に還ってくる場所は、ステキな場だと思います。</p>
+        <p>大人になって、そういう場って自分が行動しないと出会えないですからね。</p>
+      </div>
+    </div>
+    <p class="voices-note fx">Shanta Yogaのクラス・過去の講座に参加された方々の声です</p>
   </div>
 </section>
 
